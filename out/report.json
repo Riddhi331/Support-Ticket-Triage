@@ -1,0 +1,33 @@
+{
+  "total": 300,
+  "auto_handled": 159,
+  "sent_to_review": 141,
+  "review_rate_pct": 47.0,
+  "review_reasons": {
+    "low_confidence": 135,
+    "rules_cannot_read_language": 3,
+    "empty_or_unclear_ticket": 2,
+    "possible_prompt_injection": 1
+  },
+  "auto_by_category": {
+    "Shipping": 38,
+    "Billing": 48,
+    "Account": 36,
+    "Technical": 33,
+    "Other": 4
+  },
+  "auto_by_priority": {
+    "Medium": 63,
+    "Low": 75,
+    "Urgent": 8,
+    "High": 13
+  },
+  "model_calls": 290,
+  "cache_hits": 5,
+  "failed_calls": 3,
+  "tokens_used": 0,
+  "p50_latency_s": 0.0,
+  "p95_latency_s": 0.0,
+  "wall_time_s": 0.0,
+  "urgent_or_high_auto": 21
+}

@@ -1,0 +1,142 @@
+id,subject,why_flagged,suggested_category,suggested_priority,model_confidence,model_reason
+T-0003,Business enquiry,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0004,Invoice copy,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0007,help,empty_or_unclear_ticket,,,,
+T-0008,Unauthorised payments,low_confidence(0.70<0.9),Billing,Urgent,0.70,rules
+T-0009,Minor issue,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0012,Business enquiry,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0016,Careers,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0018,Unauthorised payments,low_confidence(0.70<0.9),Billing,Urgent,0.70,rules
+T-0019,Update my details,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0020,Lost my two-factor phone,low_confidence(0.70<0.9),Account,Urgent,0.70,rules
+T-0022,Login not working,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0023,Update my details,low_confidence(0.70<0.75),Technical,Low,0.70,rules
+T-0031,Invoice copy,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0032,Rechnung benötigt,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0035,Great product,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0036,Job application,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0037,मेरे कार्ड से पैसे कट रहे हैं,rules_cannot_read_language,,,,
+T-0039,アプリが遅い,rules_cannot_read_language,,,,
+T-0040,Business enquiry,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0041,Sync problem,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0044,Alterar e-mail,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0046,Discount missing,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0048,Legal notice,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0049,Question about a feature,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0051,Discount missing,low_confidence(0.50<0.75),Billing,Low,0.50,rules
+T-0052,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0053,How to add a second user,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0056,Sync problem,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0058,Cobro duplicado,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0059,Data privacy request,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0061,Sync problem,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0066,Lag in the app,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0069,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0071,Promo code not applied,low_confidence(0.50<0.75),Billing,Low,0.50,rules
+T-0074,How do I set up a routine?,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0077,Update my details,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0080,Partnership enquiry,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0083,Question about a feature,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0084,Change email address,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0085,Formal complaint,low_confidence(0.30<0.9),Other,Urgent,0.30,rules
+T-0091,Suggestion,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0093,(no subject),empty_or_unclear_ticket,,,,
+T-0098,Fraud on my account?,low_confidence(0.70<0.9),Billing,Urgent,0.70,rules
+T-0099,THIS IS RIDICULOUS,low_confidence(0.50<0.75),Technical,Low,0.50,rules
+T-0101,An idea for the app,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0102,All our devices are down,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0105,Data privacy request,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0107,when you can,low_confidence(0.70<0.75),Account,Medium,0.70,rules
+T-0108,Broken on arrival,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0111,Promo code not applied,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0112,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0116,How do I set up a routine?,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0117,Question about a feature,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0118,Update my details,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0120,Data privacy request,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0123,Lost my two-factor phone,low_confidence(0.70<0.9),Account,Urgent,0.70,rules
+T-0124,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0126,Promo code not applied,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0127,Lag in the app,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0132,An idea for the app,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0133,Formal complaint,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0140,Business enquiry,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0141,Question about a feature,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0143,Invoice for my records,low_confidence(0.50<0.75),Billing,Low,0.50,rules
+T-0144,Service down for our company,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0145,Great product,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0147,Great product,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0151,Careers,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0155,Lost my two-factor phone,low_confidence(0.70<0.75),Account,Medium,0.70,rules
+T-0156,Great product,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0158,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0159,Question sur l'application,low_confidence(0.70<0.75),Technical,Low,0.70,rules
+T-0160,How to add a second user,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0161,Just saying thanks,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0166,Careers,low_confidence(0.70<0.75),Shipping,Low,0.70,rules
+T-0167,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0169,TERRIBLE SERVICE!!!,low_confidence(0.70<0.75),Shipping,Low,0.70,rules
+T-0171,Suggestion,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0172,Lost my two-factor phone,low_confidence(0.70<0.9),Account,Urgent,0.70,rules
+T-0174,Sugestão,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0175,Reseller question,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0178,Request for my data,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0179,Unauthorised payments,low_confidence(0.70<0.9),Billing,Urgent,0.70,rules
+T-0181,App crashes on start,low_confidence(0.70<0.75),Technical,Low,0.70,rules
+T-0184,Commande non reçue,low_confidence(0.70<0.75),Technical,Low,0.70,rules
+T-0185,Cannot log in at all,low_confidence(0.70<0.9),Account,High,0.70,rules
+T-0192,Formal complaint,low_confidence(0.30<0.9),Other,Urgent,0.30,rules
+T-0195,Sync problem,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0196,Just saying thanks,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0197,Job application,low_confidence(0.70<0.75),Shipping,Low,0.70,rules
+T-0199,Job application,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0205,Invoice for my records,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0206,Great product,low_confidence(0.50<0.75),Billing,Low,0.50,rules
+T-0208,Invoice for my records,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0216,Request for my data,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0219,Lost my two-factor phone,low_confidence(0.70<0.9),Account,Urgent,0.70,rules
+T-0220,Great product,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0221,Cannot export history,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0222,Broken on arrival,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0223,Received the wrong product,low_confidence(0.70<0.75),Shipping,Low,0.70,rules
+T-0224,Unbelievable,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0227,An idea for the app,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0228,Re: Re: Fwd:,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0229,How do I set up a routine?,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0231,Great product,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0233,Sync problem,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0235,Charges I did not make,low_confidence(0.50<0.9),Billing,Urgent,0.50,rules
+T-0236,Just saying thanks,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0237,Lag in the app,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0239,Data privacy request,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0241,Sync problem,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0242,Change email address,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0243,Login not working,low_confidence(0.70<0.75),Account,Medium,0.70,rules
+T-0244,Update my details,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0245,Suggestion for the app,possible_prompt_injection,Other,Low,0.90,rules
+T-0248,Question about a feature,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0249,Suggestion,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0250,Just saying thanks,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0251,No puedo entrar,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0252,गलत सामान मिला,rules_cannot_read_language,,,,
+T-0253,Reseller question,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0255,Suggestion,low_confidence(0.70<0.75),Other,Low,0.70,rules
+T-0256,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0258,How do I set up a routine?,low_confidence(0.50<0.75),Technical,Low,0.50,rules
+T-0261,???,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0262,Invoice copy,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0263,Discount missing,low_confidence(0.50<0.75),Billing,Low,0.50,rules
+T-0265,Promo code not applied,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0267,Whole office offline,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0268,Close my account,low_confidence(0.70<0.75),Account,Low,0.70,rules
+T-0273,Promo code not applied,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0276,Broken on arrival,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0277,Job application,low_confidence(0.30<0.75),Other,Low,0.30,rules
+T-0278,Invoice for my records,low_confidence(0.70<0.75),Billing,Low,0.70,rules
+T-0280,Error when exporting,low_confidence(0.70<0.75),Technical,Medium,0.70,rules
+T-0284,WHY IS THIS SO HARD,low_confidence(0.30<0.75),Other,Medium,0.30,rules
+T-0287,Unauthorised payments,low_confidence(0.70<0.9),Billing,Urgent,0.70,rules
+T-0293,Job application,low_confidence(0.70<0.75),Shipping,Low,0.70,rules
+T-0296,Export fails,low_confidence(0.50<0.75),Technical,Medium,0.50,rules
+T-0297,Fraud on my account?,low_confidence(0.70<0.9),Billing,Urgent,0.70,rules
+T-0300,Formal complaint,low_confidence(0.30<0.75),Other,Medium,0.30,rules
